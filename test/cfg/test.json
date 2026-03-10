@@ -1,0 +1,12 @@
+{
+    "rdma": {
+        "addr":"255.255.255.255",
+        "port":5555
+    },
+    "nvmdb": {
+        "directory_path":"/mnt/pmem0/data;/mnt/pmem1/data;"
+    },
+    "meta": {
+        "meta_server":"127.0.0.1:8000"
+    }
+}

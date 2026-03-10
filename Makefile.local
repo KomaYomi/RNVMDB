@@ -1,0 +1,12 @@
+NVM_ROOT_DIR=$(top_builddir)/src/gausskernel/storage/nvmdb
+META_HOME=$(top_builddir)/meta
+
+override CXXFLAGS  += -Wwrite-strings -Wcast-align -Wreturn-type
+override CXXFLAGS  += -Wpointer-arith -Wlogical-op -Waddress -Wsizeof-pointer-memaccess -Winit-self
+override CXXFLAGS  += -DNVMDB_ADAPTER
+override CXXFLAGS += -I$(META_HOME)/proto
+override CXXFLAGS += -I$(NVM_ROOT_DIR)/comm
+override CXXFLAGS += -I$(NVM_ROOT_DIR)/cfg
+override CXXFLAGS += -I$(NVM_ROOT_DIR)/dbcore/include
+override CXXFLAGS += -I$(NVM_ROOT_DIR)/dist
+override CXXFLAGS += -std=c++14 -w -D_GLIBCXX_USE_CXX11_ABI=0
